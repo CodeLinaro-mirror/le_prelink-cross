@@ -1,3 +1,7 @@
+/*
+* SPDX-License-Identifier: GPL-2.0-or-later
+*/
+
 /* sha.h - Declaration of functions and datatypes for SHA1 sum computing
    library functions.
 
