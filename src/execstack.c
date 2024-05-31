@@ -41,7 +41,7 @@ const char *program_path;
 
 /* The full pathname of the prelink tool, or NULL if it hasn't been
    computed yet.  */
-const char *prelink_path;
+char *prelink_path;
 
 static error_t
 parse_opt (int key, char *arg, struct argp_state *state)
